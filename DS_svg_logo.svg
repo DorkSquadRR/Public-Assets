@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 447.52 322.94">
+  <defs>
+    <linearGradient id="2YF5i0z8ja" x1="174.51" y1="95.14" x2="174.51" y2="393.68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#33ebff"/>
+      <stop offset="1" stop-color="#00cae0"/>
+    </linearGradient>
+    <linearGradient id="2YF5i0z8jb" x1="344.77" y1="103.2" x2="344.77" y2="403.68" xlink:href="#2YF5i0z8ja"/>
+  </defs>
+  <g data-name="Livello 1">
+    <ellipse cx="249.71" cy="250.06" rx="121.23" ry="247.82" transform="rotate(-60.44 160.665 228.034)" fill="#e0f1f6"/>
+    <path d="M308.29 210.37C279.19 136 183.21 43 29.77 130.68l26 65.25a174 174 0 0123.61-11.88l61 178.46c-12.07.17-39.74-1.86-49.89-10.55-11.29-9.66 24.32 42.56 110.3 41.71 98.96-.97 140-100.24 107.5-183.3zm-111 135l-47.58-174.21c29.58 2.67 60 18 81.18 60.54 28.51 57.3.92 94.09-33.61 113.64z" transform="translate(-25.95 -88.59)" fill="url(#2YF5i0z8ja)" stroke-miterlimit="10" stroke="#fff" stroke-width="5"/>
+    <path d="M392.19 205.85L452.51 182s-13.13-70.64-92.39-78.27S255 167.94 254.8 195s12.29 104.93 84.73 89.5c32.8-7 45.66 5.69 43.76 24.7-2.31 23.08-47.18 61.44-115 .45L237 336.56s25 67.06 97.06 67.12c65 .05 123.74-39 112.62-114.43-5.65-38.35-39.17-71.86-89.06-67.36-57 5.14-34.49-49-2.5-49.95 39.07-1.17 37.07 33.91 37.07 33.91z" transform="translate(-25.95 -88.59)" fill="url(#2YF5i0z8jb)" stroke-miterlimit="10" stroke="#fff" stroke-width="5"/>
+    <path stroke="#868686" stroke-width="9" fill="none" stroke-miterlimit="10" d="M125.81 223.01l35.78 58.95 73.1-31.2-6.16-71.85m21.78-7.66l47.54 50.6 66.1-31-12.83-60.64"/>
+    <path stroke="#1a1a1a" stroke-width="13" fill="none" stroke-miterlimit="10" d="M76.64 234.99l2.31-23.08 43.37 11.71 11.58-14.36 70.64-29.63 24.02.28 21.75-8.66 14.03-15.92 67.1-31.03 16.05 1.52-11.5-33.17"/>
+  </g>
+</svg>
